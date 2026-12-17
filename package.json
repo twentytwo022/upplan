@@ -1,0 +1,16 @@
+{
+  "name": "upplan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UPPLAN - Real-Time Trading Discipline & Accountability System",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build": "npm run install:all && cd client && npm run build",
+    "start": "cd server && npm start",
+    "dev": "cd server && npm run dev",
+    "seed": "cd server && npm run seed"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
